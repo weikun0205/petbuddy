@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "kzYbxgmxU-3wYeuew_r1A"
+uri = "file://artifacts/pet-buddy/assets/images/icon.png"
+type = "image"
+title = "pet buddy app icon"
+
+[[generated]]
+id = "jSabxCjIaupr6rTNnm9pe"
+uri = "file://artifacts/pet-buddy/assets/images/pets-banner.png"
+type = "image"
+title = "pet characters banner"
